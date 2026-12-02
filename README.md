@@ -153,7 +153,7 @@ Compass should now show the `mern_todo_app` database with a `users` collection.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/OwaisCodes/MERN-TODO-APP.git
 cd mern-todo-app
 ```
 
@@ -221,6 +221,26 @@ Health check:
 ```text
 GET http://localhost:5000/api/health
 ```
+
+## Frontend Setup
+
+Open a new terminal in the project root directory and navigate to the frontend folder:
+
+cd frontend
+
+Install all required frontend dependencies:
+
+npm install
+
+If a .env.example file exists in the frontend folder, create a copy named .env and configure the required environment variables.
+
+After installing dependencies, start the frontend development server:
+
+npm run dev
+
+Open the local URL shown in your terminal (usually http://localhost:5173) in your browser to access the application.
+
+Important: Keep the backend and frontend servers running in two separate terminals. The backend must be running for the frontend to communicate with the API.
 
 ## API Documentation
 
